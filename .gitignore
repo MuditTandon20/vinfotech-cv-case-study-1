@@ -3,3 +3,4 @@ __pycache__/
 data/synthetic/
 outputs/reference_check/
 .venv/
+*.zip
