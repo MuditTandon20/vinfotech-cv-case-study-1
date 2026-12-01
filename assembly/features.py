@@ -10,13 +10,13 @@ Three measures, each chosen for a specific kind of part:
   with an FFT and keep the best.  Each patch is normalised to zero mean / unit
   variance, which cancels brightness and contrast changes.
 
-* ``fixed_similarity`` - ordinary normalised cross-correlation for parts whose
-  orientation is fixed relative to the plate (cable connector).
+* ``fixed_similarity_map`` - ordinary normalised cross-correlation for parts
+  whose orientation is fixed relative to the plate (cable connector).
 
-* ``plate_fraction`` - fraction of pixels in a region that look like bare base
-  plate (blue).  Used where a part is mostly hidden under rotating gears
-  (bearing blocks, motor body): what matters is that *something* grey covers
-  the plate there.
+* ``plate_mask`` / ``annulus_mask`` - which pixels look like bare (blue) base
+  plate.  checks.py uses them for parts that are mostly hidden under rotating
+  gears (bearing blocks): what matters is that *something* covers the plate
+  there.
 """
 from __future__ import annotations
 
@@ -123,7 +123,7 @@ def gray(lab: np.ndarray) -> np.ndarray:
 def fixed_similarity_map(lab: np.ndarray, rect, template: np.ndarray, radius: int):
     """TM_CCOEFF_NORMED of `template` over the rect shifted by up to `radius` px.
 
-    Returns (score_map, origin) where score_map[j, i] is the score for offset
+    Returns score_map, where score_map[j, i] is the score for offset
     (i - radius, j - radius)."""
     x0, y0, x1, y1 = rect
     w, h = x1 - x0, y1 - y0
