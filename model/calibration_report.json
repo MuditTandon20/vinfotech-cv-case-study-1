@@ -1,0 +1,191 @@
+{
+ "Corner bolt + washer (top-left)": {
+  "threshold": 0.658,
+  "worst_good": 0.908,
+  "worst_good_case": "good_light0.85",
+  "worst_bad": 0.366,
+  "worst_bad_case": "missing_Corner_bolt_+_washer_(top-left)",
+  "margin": 0.542,
+  "note": ""
+ },
+ "Corner bolt + washer (top-right)": {
+  "threshold": 0.711,
+  "worst_good": 0.961,
+  "worst_good_case": "good_light0.85",
+  "worst_bad": 0.3,
+  "worst_bad_case": "moved_Corner_bolt_+_washer_(top-right)",
+  "margin": 0.661,
+  "note": ""
+ },
+ "Corner bolt + washer (bottom-left)": {
+  "threshold": 0.721,
+  "worst_good": 0.971,
+  "worst_good_case": "held_out",
+  "worst_bad": 0.21,
+  "worst_bad_case": "missing_Corner_bolt_+_washer_(bottom-left)",
+  "margin": 0.761,
+  "note": ""
+ },
+ "Corner bolt + washer (bottom-right)": {
+  "threshold": 0.71,
+  "worst_good": 0.96,
+  "worst_good_case": "good_light0.85",
+  "worst_bad": 0.432,
+  "worst_bad_case": "moved_Corner_bolt_+_washer_(bottom-right)",
+  "margin": 0.528,
+  "note": ""
+ },
+ "Large brass output gear": {
+  "threshold": 0.682,
+  "worst_good": 0.932,
+  "worst_good_case": "held_out",
+  "worst_bad": 0.212,
+  "worst_bad_case": "missing_Large_brass_output_gear",
+  "margin": 0.72,
+  "note": ""
+ },
+ "Washer + nut on output gear": {
+  "threshold": 0.745,
+  "worst_good": 0.902,
+  "worst_good_case": "held_out",
+  "worst_bad": 0.641,
+  "worst_bad_case": "missing_Large_brass_output_gear",
+  "margin": 0.261,
+  "note": ""
+ },
+ "Idler gear": {
+  "threshold": 0.529,
+  "worst_good": 0.779,
+  "worst_good_case": "good_gradient",
+  "worst_bad": 0.302,
+  "worst_bad_case": "missing_Idler_gear",
+  "margin": 0.477,
+  "note": ""
+ },
+ "Circlip on idler gear": {
+  "threshold": 0.728,
+  "worst_good": 0.978,
+  "worst_good_case": "good_light0.85",
+  "worst_bad": 0.342,
+  "worst_bad_case": "moved_Idler_gear",
+  "margin": 0.636,
+  "note": ""
+ },
+ "Compound gear": {
+  "threshold": 0.658,
+  "worst_good": 0.908,
+  "worst_good_case": "good_light1.12",
+  "worst_bad": 0.286,
+  "worst_bad_case": "moved_Compound_gear",
+  "margin": 0.622,
+  "note": ""
+ },
+ "Circlip on compound gear": {
+  "threshold": 0.733,
+  "worst_good": 0.983,
+  "worst_good_case": "good_light1.12",
+  "worst_bad": 0.56,
+  "worst_bad_case": "moved_Circlip_on_compound_gear",
+  "margin": 0.423,
+  "note": ""
+ },
+ "Bearing block (compound gear)": {
+  "threshold": 0.75,
+  "worst_good": 1.0,
+  "worst_good_case": "good_gradient",
+  "worst_bad": 0.102,
+  "worst_bad_case": "missing_Bearing_block_(compound_gear)",
+  "margin": 0.898,
+  "note": ""
+ },
+ "Bearing block (idler gear)": {
+  "threshold": 0.75,
+  "worst_good": 1.0,
+  "worst_good_case": "good_gradient",
+  "worst_bad": 0.102,
+  "worst_bad_case": "missing_Bearing_block_(idler_gear)",
+  "margin": 0.898,
+  "note": ""
+ },
+ "Bearing-block screw (compound, top)": {
+  "threshold": 0.5,
+  "worst_good": 0.521,
+  "worst_good_case": "good_light1.12",
+  "worst_bad": 0.485,
+  "worst_bad_case": "missing_Bearing-block_screw_(compound,_top)",
+  "margin": 0.036,
+  "note": ""
+ },
+ "Bearing-block screw (compound, bottom)": {
+  "threshold": 0.561,
+  "worst_good": 0.727,
+  "worst_good_case": "good_light0.85",
+  "worst_bad": 0.45,
+  "worst_bad_case": "moved_Bearing-block_screw_(compound,_bottom)",
+  "margin": 0.276,
+  "note": ""
+ },
+ "Bearing-block screw (idler, top)": {
+  "threshold": 0.772,
+  "worst_good": 0.854,
+  "worst_good_case": "good_gradient",
+  "worst_bad": 0.717,
+  "worst_bad_case": "missing_Bearing-block_screw_(idler,_top)",
+  "margin": 0.137,
+  "note": ""
+ },
+ "Bearing-block screw (idler, bottom)": {
+  "threshold": 0.713,
+  "worst_good": 0.963,
+  "worst_good_case": "good_rot-4",
+  "worst_bad": 0.431,
+  "worst_bad_case": "moved_Bearing-block_screw_(idler,_bottom)",
+  "margin": 0.532,
+  "note": ""
+ },
+ "Motor on mounting plate": {
+  "threshold": 0.545,
+  "worst_good": 0.683,
+  "worst_good_case": "held_out",
+  "worst_bad": 0.452,
+  "worst_bad_case": "missing_Motor_on_mounting_plate",
+  "margin": 0.231,
+  "note": ""
+ },
+ "Motor-plate screw (bottom-right)": {
+  "threshold": 0.645,
+  "worst_good": 0.652,
+  "worst_good_case": "good_light0.85",
+  "worst_bad": 0.639,
+  "worst_bad_case": "missing_Motor-plate_screw_(bottom-right)",
+  "margin": 0.013,
+  "note": ""
+ },
+ "Motor-plate screw (top-left)": {
+  "threshold": 0.677,
+  "worst_good": 0.812,
+  "worst_good_case": "held_out",
+  "worst_bad": 0.587,
+  "worst_bad_case": "missing_Motor-plate_screw_(top-left)",
+  "margin": 0.226,
+  "note": ""
+ },
+ "Pinion gear on motor": {
+  "threshold": 0.689,
+  "worst_good": 0.939,
+  "worst_good_case": "good_light0.85",
+  "worst_bad": 0.432,
+  "worst_bad_case": "missing_Motor_on_mounting_plate",
+  "margin": 0.507,
+  "note": ""
+ },
+ "Cable connector in motor socket": {
+  "threshold": 0.729,
+  "worst_good": 0.979,
+  "worst_good_case": "good_light0.85",
+  "worst_bad": 0.53,
+  "worst_bad_case": "missing_Cable_connector_in_motor_socket",
+  "margin": 0.449,
+  "note": ""
+ }
+}

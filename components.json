@@ -1,0 +1,348 @@
+{
+ "_doc": "Component map in the canonical plate-aligned frame (1400x1000 canvas, plate centred). 'probes' = list of [cx, cy, r_in, r_out] annuli that together describe the part (all move together). 'search' = px radius the part may legitimately drift (assembly tolerance). 'misplace_search' = wider radius scanned to tell 'misplaced' (found elsewhere) from 'missing' (not found).",
+ "components": [
+  {
+   "name": "Base plate",
+   "group": "Base plate",
+   "kind": "plate"
+  },
+  {
+   "name": "Corner bolt + washer (top-left)",
+   "group": "Corner mounting bolts with washers",
+   "search": 8,
+   "misplace_search": 40,
+   "probes": [
+    [
+     117,
+     112,
+     0,
+     40
+    ]
+   ],
+   "kind": "rot"
+  },
+  {
+   "name": "Corner bolt + washer (top-right)",
+   "group": "Corner mounting bolts with washers",
+   "search": 8,
+   "misplace_search": 40,
+   "probes": [
+    [
+     1285,
+     110,
+     0,
+     40
+    ]
+   ],
+   "kind": "rot"
+  },
+  {
+   "name": "Corner bolt + washer (bottom-left)",
+   "group": "Corner mounting bolts with washers",
+   "search": 8,
+   "misplace_search": 40,
+   "probes": [
+    [
+     117,
+     887,
+     0,
+     40
+    ]
+   ],
+   "kind": "rot"
+  },
+  {
+   "name": "Corner bolt + washer (bottom-right)",
+   "group": "Corner mounting bolts with washers",
+   "search": 8,
+   "misplace_search": 40,
+   "probes": [
+    [
+     1285,
+     887,
+     0,
+     40
+    ]
+   ],
+   "kind": "rot"
+  },
+  {
+   "name": "Large brass output gear",
+   "group": "Large brass output gear",
+   "search": 12,
+   "misplace_search": 80,
+   "probes": [
+    [
+     397,
+     600,
+     60,
+     215
+    ]
+   ],
+   "kind": "rot"
+  },
+  {
+   "name": "Washer + nut on output gear",
+   "group": "Washer and nut on the output gear",
+   "search": 12,
+   "misplace_search": 40,
+   "probes": [
+    [
+     397,
+     600,
+     16,
+     52
+    ]
+   ],
+   "kind": "rot"
+  },
+  {
+   "name": "Idler gear",
+   "group": "Middle (idler) gear",
+   "search": 12,
+   "misplace_search": 80,
+   "probes": [
+    [
+     747,
+     603,
+     55,
+     150
+    ]
+   ],
+   "kind": "rot"
+  },
+  {
+   "name": "Circlip on idler gear",
+   "group": "Circlip on the idler gear",
+   "search": 12,
+   "misplace_search": 30,
+   "probes": [
+    [
+     747,
+     603,
+     0,
+     48
+    ]
+   ],
+   "kind": "rot"
+  },
+  {
+   "name": "Compound gear",
+   "group": "Compound gear (upper gear visible)",
+   "search": 12,
+   "misplace_search": 80,
+   "probes": [
+    [
+     867,
+     393,
+     55,
+     180
+    ]
+   ],
+   "kind": "rot"
+  },
+  {
+   "name": "Circlip on compound gear",
+   "group": "Circlip on the compound gear",
+   "search": 12,
+   "misplace_search": 30,
+   "probes": [
+    [
+     867,
+     393,
+     0,
+     48
+    ]
+   ],
+   "kind": "rot"
+  },
+  {
+   "name": "Bearing block (compound gear)",
+   "group": "Bearing blocks",
+   "search": 10,
+   "misplace_search": 60,
+   "probes": [
+    [
+     767,
+     235,
+     0,
+     30
+    ],
+    [
+     953,
+     565,
+     0,
+     30
+    ]
+   ],
+   "kind": "coverage"
+  },
+  {
+   "name": "Bearing block (idler gear)",
+   "group": "Bearing blocks",
+   "search": 10,
+   "misplace_search": 60,
+   "probes": [
+    [
+     667,
+     460,
+     0,
+     30
+    ],
+    [
+     826,
+     732,
+     0,
+     30
+    ]
+   ],
+   "kind": "coverage"
+  },
+  {
+   "name": "Bearing-block screw (compound, top)",
+   "group": "Screws on the bearing blocks",
+   "search": 8,
+   "misplace_search": 30,
+   "probes": [
+    [
+     767,
+     235,
+     0,
+     15
+    ]
+   ],
+   "kind": "rot"
+  },
+  {
+   "name": "Bearing-block screw (compound, bottom)",
+   "group": "Screws on the bearing blocks",
+   "search": 8,
+   "misplace_search": 30,
+   "probes": [
+    [
+     953,
+     565,
+     0,
+     20
+    ]
+   ],
+   "kind": "rot",
+   "angles": [
+    -25,
+    155
+   ]
+  },
+  {
+   "name": "Bearing-block screw (idler, top)",
+   "group": "Screws on the bearing blocks",
+   "search": 8,
+   "misplace_search": 30,
+   "probes": [
+    [
+     667,
+     460,
+     0,
+     15
+    ]
+   ],
+   "kind": "rot"
+  },
+  {
+   "name": "Bearing-block screw (idler, bottom)",
+   "group": "Screws on the bearing blocks",
+   "search": 8,
+   "misplace_search": 30,
+   "probes": [
+    [
+     829,
+     745,
+     0,
+     22
+    ]
+   ],
+   "kind": "rot",
+   "angles": [
+    -30,
+    150
+   ]
+  },
+  {
+   "name": "Motor on mounting plate",
+   "group": "Motor on its mounting plate",
+   "search": 10,
+   "misplace_search": 50,
+   "probes": [
+    [
+     1102,
+     333,
+     68,
+     100
+    ]
+   ],
+   "kind": "rot",
+   "angles": [
+    -110,
+    110
+   ],
+   "max_rot": 10
+  },
+  {
+   "name": "Motor-plate screw (bottom-right)",
+   "group": "Screws on the motor mounting plate",
+   "search": 8,
+   "misplace_search": 30,
+   "probes": [
+    [
+     1187,
+     405,
+     0,
+     22
+    ]
+   ],
+   "kind": "rot"
+  },
+  {
+   "name": "Motor-plate screw (top-left)",
+   "group": "Screws on the motor mounting plate",
+   "search": 8,
+   "misplace_search": 30,
+   "probes": [
+    [
+     980,
+     275,
+     0,
+     18
+    ]
+   ],
+   "kind": "rot"
+  },
+  {
+   "name": "Pinion gear on motor",
+   "group": "Pinion gear on the motor",
+   "search": 10,
+   "misplace_search": 40,
+   "probes": [
+    [
+     1102,
+     333,
+     0,
+     68
+    ]
+   ],
+   "kind": "rot"
+  },
+  {
+   "name": "Cable connector in motor socket",
+   "group": "Cable connector plugged into the motor socket",
+   "search": 10,
+   "misplace_search": 50,
+   "kind": "fixed",
+   "rect": [
+    1075,
+    188,
+    1135,
+    236
+   ]
+  }
+ ]
+}

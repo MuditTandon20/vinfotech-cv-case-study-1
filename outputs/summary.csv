@@ -1,0 +1,7 @@
+image,verdict,missing_or_misplaced,seconds
+test_01.png,NOT OK,Washer + nut on output gear (missing),1.97
+test_02.png,OK,,1.54
+test_03.png,OK,,1.49
+test_04.png,NOT OK,Circlip on idler gear (missing),1.68
+test_05.png,OK,,1.49
+test_06.png,NOT OK,Idler gear (missing); Circlip on idler gear (missing),3.23
