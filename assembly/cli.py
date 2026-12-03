@@ -14,6 +14,7 @@ import time
 from pathlib import Path
 
 import cv2
+import numpy as np
 
 from . import checks as K
 from .align import AlignmentError
@@ -44,11 +45,27 @@ def get_model(args, force=False):
     return comps
 
 
+def read_image(path: Path):
+    """Read a colour image, or return None if the file is missing or not a readable image.
+
+    np.fromfile + imdecode instead of cv2.imread so non-ASCII Windows paths also work.
+    """
+    try:
+        data = np.fromfile(str(path), dtype=np.uint8)
+    except OSError:
+        return None
+    return cv2.imdecode(data, cv2.IMREAD_COLOR) if data.size else None
+
+
 def inspect_one(path: Path, comps, out_dir: Path, verbose=True):
     t0 = time.time()
-    img = cv2.imread(str(path))
+    img = read_image(path)
     if img is None:
-        raise ValueError(f"cannot read image {path}")
+        # Report and carry on: one bad file must not stop a whole folder run.
+        if verbose:
+            print(f"\n{path.name}: ERROR  (cannot read image: missing, empty or not an image file)")
+        return dict(image=path.name, verdict="ERROR", failed=[("cannot read image", "ERROR")],
+                    seconds=time.time() - t0)
     try:
         p = K.prepare(img)
     except AlignmentError as e:
@@ -86,7 +103,9 @@ def print_table(rows):
         print(f"{r['image']:{w_img}s}  {r['verdict']:7s}  {r['seconds']:4.1f}s  {problems}")
     print("-" * 100)
     n_ok = sum(r["verdict"] == "OK" for r in rows)
-    print(f"{len(rows)} images: {n_ok} OK, {len(rows) - n_ok} NOT OK")
+    n_err = sum(r["verdict"] == "ERROR" for r in rows)
+    line = f"{len(rows)} images: {n_ok} OK, {len(rows) - n_ok - n_err} NOT OK"
+    print(line + (f", {n_err} unreadable" if n_err else ""))
 
 
 def main():
@@ -110,9 +129,11 @@ def main():
 
     if args.image:
         r = inspect_one(args.image, comps, args.out)
-        sys.exit(0 if r["verdict"] == "OK" else 1)
+        sys.exit({"OK": 0, "NOT OK": 1}.get(r["verdict"], 2))
 
-    files = sorted(p for p in args.folder.iterdir() if p.suffix.lower() in IMG_EXT)
+    if not args.folder.is_dir():
+        sys.exit(f"folder not found: {args.folder}")
+    files =sorted(p for p in args.folder.iterdir() if p.suffix.lower() in IMG_EXT)
     if not files:
         sys.exit(f"no images in {args.folder}")
     rows = [inspect_one(p, comps, args.out) for p in files]

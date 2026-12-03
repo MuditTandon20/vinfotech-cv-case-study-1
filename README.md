@@ -17,7 +17,7 @@ Put the images under `data/candidate_pack/` (`reference_good/`, `test_images/`),
 ## Run
 
 ```powershell
-# one image  (exit code 0 = OK, 1 = NOT OK)
+# one image  (exit code 0 = OK, 1 = NOT OK, 2 = file missing or not a readable image)
 python inspect.py --image data/candidate_pack/test_images/test_01.png
 
 # a whole folder: per-image verdicts, summary table, outputs/summary.csv
